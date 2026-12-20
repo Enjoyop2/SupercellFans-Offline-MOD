@@ -19,18 +19,18 @@ Those who create mods:
 
 |Game|Version|Processor|Owner|UseFrida|İmage|
 | -- | -- | -- | -- | -- | -- |
-| HD | [1.19.88](https://www.mediafire.com/file/50x9c2ogto62gzq/Hay+Day+v1.19.88+OFF+MOD-1.apk/file) | armeabi-v7a | MeteHun | false | ![1](img/hd_v1.19.88.jpg) |
+| HD | [1.19.88](https://www.mediafire.com/file/50x9c2ogto62gzq/Hay+Day+v1.19.88+OFF+MOD-1.apk/file) | armeabi-v7a | MeteHun | false | ![1](img/hd_v1.19.88.png) |
 | BB | [16.24](https://www.mediafire.com/file/2503r9ns5cyjmv7/Boom+Beach+v16.24.apk/file) | armeabi-v7a | Magich | false | ![1](img/bb_v16.png) |
 | BB | [20.46](https://www.mediafire.com/file/a5iggddjqacgooj/Boom+Beach+v20.46.apk/file) | armeabi-v7a | MeteHun | false | ![1](img/bb_v20.png) |
-| CoC | [5.2.4](https://drive.google.com/file/d/14SkYm4vEp2Lsr3YKm3qjzoL7Mo4vSij2) | armeabi-v7a | Mr Vitalik & MeteHun | true | ![1](img/coc_v5.2.jpg) |
-| CoC | [7.1.1](https://drive.google.com/file/d/1--NJDWCxf5vwkO4bEW4N-k3guQrpTup1) | armeabi-v7a | MeteHun | false | ![1](img/coc_v7.jpg) |
-| CoC | [9.256.8](https://www.mediafire.com/file/33t97ke9ev789tk/Clash.of.Clans.v9.256.8.offline.apk/file) | armeabi-v7a | russhty | true | ![1](img/coc_v7.jpg) |
-| CoC | [13.369.18](https://drive.google.com/file/d/1DYXvmCByB2biZ_9wkcLdY-SNuKdu8Ma4) | armeabi-v7a | Mr Vitalik | true | ![1](img/coc_v13.jpg) ![2](img/coc_v13_bb.jpg) |
+| CoC | [5.2.4](https://drive.google.com/file/d/14SkYm4vEp2Lsr3YKm3qjzoL7Mo4vSij2) | armeabi-v7a | Mr Vitalik & MeteHun | true | ![1](img/coc_v5.2.png) |
+| CoC | [7.1.1](https://drive.google.com/file/d/1--NJDWCxf5vwkO4bEW4N-k3guQrpTup1) | armeabi-v7a | MeteHun | false | ![1](img/coc_v7.png) |
+| CoC | [9.256.8](https://www.mediafire.com/file/33t97ke9ev789tk/Clash.of.Clans.v9.256.8.offline.apk/file) | armeabi-v7a | russhty | true | ![1](img/coc_v7.png) |
+| CoC | [13.369.18](https://drive.google.com/file/d/1DYXvmCByB2biZ_9wkcLdY-SNuKdu8Ma4) | armeabi-v7a | Mr Vitalik | true | ![1](img/coc_v13.png) ![2](img/coc_v13_bb.png) |
 | BS | [11.112](https://www.mediafire.com/file/g6zo96etrdn3z3s/BetaBrawl.apk/file?dkey=kqyddkwowah&r=1980) | armeabi-v7a | Peterson | true | ![1](img/bs_v11.png) |
 | BS | [26.184](https://www.mediafire.com/file/jo2jldzbx0heis0/ClassicBrawl-Offline.signed.apk/file) | armeabi-v7a | Peterson | true | ![1](img/bs_v26.png) |
 | BS | [29.258](https://www.mediafire.com/file/8sqpv4d3iupl6pc/BrawlStars-v29-Offline.apk/file) | armeabi-v7a | Peterson | true | ![1](img/bs_v29.png) |
-| CQ | [0.441.143](https://www.mediafire.com/file/1y12a713nnqhzms/ClashQuest+v0.441.143+OFF+MOD.apk/file) | arm64-v8a | Magich | true | ![1](img/cq_v0.441.png) ![2](img/cq_v0.441_b.jpg) ![3](img/cq_v0.441_cw.jpg) |
-
+| CQ | [0.441.143](https://www.mediafire.com/file/1y12a713nnqhzms/ClashQuest+v0.441.143+OFF+MOD.apk/file) | arm64-v8a | Magich | true | ![1](img/cq_v0.441.png) ![2](img/cq_v0.441_b.png) ![3](img/cq_v0.441_cw.png) |
+| CM | [1.1143.2](https://www.mediafire.com/file/cfkwd8s6z39rpau/clashmini-standalone.apk/file) | arm64-v8a |  | false | ![1](img/cm_v1.1143.png) |
 
 ## 📜 Legal & Disclaimer
 
